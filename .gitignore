@@ -11,6 +11,12 @@
 # production
 /build
 
+# keys
+/src/config/key.js
+/src/config/key.ts
+/src/config/key.tsx
+/src/config/key.tsx
+
 # misc
 .DS_Store
 .env.local
